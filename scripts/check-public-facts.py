@@ -33,6 +33,12 @@ BANNED = {
     "strong revenue lift": "Clover revenue impact is unmeasured (7-8x was the PM's verbal estimate); interview-only",
     "30 minutes - 1 hour": "Clover visit-length figure has no source; cut 2026-09-23",
     "voice and tone": "Clover brand/voice was the agency's; retired 2026-09-23",
+    "back on track": "doc.ai: Omix was canceled after the Sharecare acquisition, never got back on track (2026-11-20)",
+    "contributed to 1M": "Amazon 1M+ subscribers was a projection; say projected (canonical title-drift note)",
+    "helped increase the product subscription": "Amazon 1M+ subscribers was a projection; say projected",
+    "did the 2014 TaskRabbit rebrand": "TaskRabbit: he helped with the rebrand (started as contractor); never 'did' it",
+    "did the TaskRabbit rebrand": "TaskRabbit: he helped with the rebrand; never 'did' it",
+    "Lead Design Engineer": "not a target title; targets are Design Engineer, Product Design Engineer, Product Designer (2026-11-20)",
 }
 
 # Private application packets reuse surface copy, and corrections do not survive copy-paste
@@ -145,7 +151,7 @@ def main() -> int:
         return 1
 
     print("PASS  public facts align across five core surfaces and available supporting evidence.")
-    print("NOTE  run ../portfolio-voice-backend/test-facts.mjs for the sixth, hidden agent catalog.")
+    print("NOTE  agent surfaces 6-7 (facts.js, grounding.js) are checked by test-facts.mjs, run from verify.sh.")
     return 0
 
 
