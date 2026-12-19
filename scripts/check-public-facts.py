@@ -38,7 +38,7 @@ BANNED = {
     "helped increase the product subscription": "Amazon 1M+ subscribers was a projection; say projected",
     "did the 2014 TaskRabbit rebrand": "TaskRabbit: he helped with the rebrand (started as contractor); never 'did' it",
     "did the TaskRabbit rebrand": "TaskRabbit: he helped with the rebrand; never 'did' it",
-    "Lead Design Engineer": "not a target title; targets are Design Engineer, Product Design Engineer, Product Designer (2026-11-20)",
+    "Lead Design Engineer": "not a target title; targets are Design Engineer, Product Engineer, Product Manager (2026-12-19)",
 }
 
 # Private application packets reuse surface copy, and corrections do not survive copy-paste
