@@ -65,7 +65,11 @@
             "position": "Software Engineer",
             "startDate": "2023-06",
             "endDate": "2024-02",
-            "summary": "Designed and implemented cross-app dark mode and visual consistency for Jira and Confluence Cloud products serving a 500K+ installed/reachable user base. Shipped through PR review, automated tests, visual QA, and the team's existing CI/CD; authored README and setup documentation.",
+            "highlights": [
+                "Designed and implemented cross-app dark mode and visual consistency for Jira and Confluence Cloud products serving a 500K+ installed/reachable user base.",
+                "Shipped through PR review, automated tests, visual QA, and the team's existing CI/CD.",
+                "Authored README and setup documentation."
+            ],
             "_gap_before": "Jan-Jun 2023: deliberate time off to build production engineering depth. Not an unexplained gap; it is the pivot the whole positioning rests on.",
             "location": "Remote"
         },
@@ -170,7 +174,7 @@
     "skills": [
         {
             "name": "Product & Design",
-            "resumeShow": 13,
+            "resumeShow": 14,
             "keywords": [
                 "Product design (0 to 1)",
                 "Founding designer",
@@ -179,6 +183,7 @@
                 "Design tokens",
                 "UX research",
                 "Prototyping",
+                "Motion prototyping (Principle)",
                 "WCAG accessibility",
                 "Product strategy",
                 "Elder-care UX",
@@ -192,12 +197,13 @@
         },
         {
             "name": "Production Engineering",
-            "resumeShow": 8,
+            "resumeShow": 9,
             "keywords": [
                 "React",
                 "TypeScript",
                 "Next.js",
                 "HTML/CSS",
+                "CSS animation",
                 "Cloudflare Workers",
                 "CI/CD",
                 "Real-time systems",
@@ -268,7 +274,7 @@
             },
             "product-engineer": {
                 "label": "Product Engineer",
-                "summary": "Product engineer with 14 years of product design behind every decision. I own features end to end, from the user problem to production React and TypeScript. I build with AI coding agents: I define the architecture, contracts, and acceptance criteria, agents implement inside them, and I own review, tests, and safety, including a regression test for every confirmed failure. Most recently I built a voice-AI system whose crisis paths are deterministic code the model cannot override, and co-founded and shipped a real-time collaborative whiteboard inside Discord that peaked at 1,043 monthly active users.",
+                "summary": "Product engineer with 14 years of product design behind every decision. I own features end to end, from the user problem to production React and TypeScript. I build with AI coding agents: I define the architecture, contracts, and acceptance criteria, agents implement inside them, and I own review, tests, and safety, including a regression test for every confirmed failure. Most recently I built a voice-AI system whose crisis paths are deterministic code the model cannot override, and co-founded and shipped a real-time collaborative whiteboard inside Discord that peaked at 1,035 monthly active users.",
                 "skillsOrder": ["Production Engineering", "AI-Native Systems", "Product & Design"]
             },
             "ai-product-engineer": {
